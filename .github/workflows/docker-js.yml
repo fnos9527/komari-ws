@@ -4,9 +4,9 @@ on:
   push:
     branches: [main]
     paths:
-      - 'js/index.js'
-      - 'js/package.json'
-      - 'js/Dockerfile'
+      - 'index.js'
+      - 'package.json'
+      - 'Dockerfile'
       - '.github/workflows/docker-js.yml'
   workflow_dispatch:
 
