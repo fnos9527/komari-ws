@@ -16,12 +16,12 @@ const { WebSocket, createWebSocketStream } = require('ws');
 // ========================== 环境变量配置 ==========================
 const UUID = process.env.UUID || 'd1cf4b9c-3e57-085d-b34a-797fcf801380'; // 
 const KOMARI_SERVER = process.env.KOMARI_SERVER || 'https://komari.afnos86.xx.kg';     // 
-const KOMARI_TOKEN = process.env.KOMARI_TOKEN || '';       // 
+const KOMARI_TOKEN = process.env.KOMARI_TOKEN || 'tJ2EqQl2QjEZuGxGpAacZv';       // 
 const DOMAIN = process.env.DOMAIN || '';    // xxx.xxx.com
 const AUTO_ACCESS = process.env.AUTO_ACCESS || false;      // 
 const SUB_PATH = process.env.SUB_PATH || 'sub';            // 
 const NAME = process.env.NAME || '';                       // 
-const PORT = process.env.PORT || 3000;                     // 
+const PORT = process.env.PORT || 8000;                     // 
 const TLS_MODE = /^(1|true|yes|on)$/i.test(process.env.TLS || 'true');  // 
 const TLS_CERT = process.env.TLS_CERT || '';               // 
 const TLS_KEY = process.env.TLS_KEY || '';                 // 
